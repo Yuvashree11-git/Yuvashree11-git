@@ -21,6 +21,7 @@ At Omega Healthcare, I analysed more than 10,000 medical insurance claims a mont
 
 ### [Data Analyst Portfolio](https://github.com/Yuvashree11-git/data-analyst-portfolio)
 
+- **Healthcare Claims Analytics** — SQL/Python analysis of 126,439 synthetic claims across 12 months (about 10,537 a month, similar scale to my AR analyst work): paid/denied/rejected rates, denial-reason Pareto, payer performance, turnaround time, recovery rate and a dashboard-ready CSV. Synthetic demo data only, no real patient or payer data.
 - **Salon Booking Analytics** — EDA on 12+ months of synthetic appointment data; 3 peak booking windows, 5 high-demand services, Excel/Power BI dashboard with 8 KPIs, and a 23% gap between peak capacity and actual bookings supporting a dynamic pricing recommendation.
 - **Student Engagement Detection & Reporting** — Python/OpenCV classification of active, passive and absent engagement from 500+ annotated image frames, with session-level reporting saving around 30 minutes of manual effort per session.
 
